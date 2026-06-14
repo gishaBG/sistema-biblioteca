@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Registro de Usuario</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+    <!-- Barra de Navegación -->
+<nav class="navbar">
+  <div class="navbar-left">
+    <img src="logo_eco.png" alt="logoEco" class="logo" />
+    <span class="navbar-title">Biblioteca de Economía</span>
+  </div>
+  <div class="navbar-right">
+    <a href="menu.html" class="navbar-link"><i class="fas fa-home"></i> Volver</a>
+  </div>
+</nav>
+
+  <form id="registroForm" class="form-box">
+    <h2>
+      <img src="usuario.png" alt="Icono de usuario" style="width: 40px; vertical-align: middle; margin-right: 8px;">
+      Registro de Usuario
+    </h2>
+    <input type="text" id="matricula" placeholder="Matrícula" required />
+    <input type="text" id="nombre" placeholder="Nombre completo" required />
+    <select id="facultad" required>
+      <option value="">Selecciona una facultad</option>
+      <option value="Ingeniería">Facultad de Ingeniería</option>
+      <option value="Derecho">Facultad de Derecho</option>
+      <option value="Química">Facultad de Química</option>
+      <option value="Economía">Facultad de Economía</option>
+      <option value="Comunicación">Facultad de Comunicación</option>
+    </select>
+    <input type="tel" id="telefono" placeholder="Número de teléfono" required />
+    <button type="submit">Registrar</button>
+  </form>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>

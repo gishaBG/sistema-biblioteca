@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="estiloPrestamos.css">
+    <title>Registro de Préstamos de Libros</title>
+</head>
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const usuario = JSON.parse(localStorage.getItem("usuarioSeleccionado"));
+
+        if (usuario) {
+            document.getElementById("matriculaUsuario").value = usuario.matricula;
+            document.getElementById("nombreUsuario").value = usuario.nombre;
+            document.getElementById("facultadUsuario").value = usuario.facultad;
+            document.getElementById("telefonoUsuario").value = usuario.telefono;
+        } else {
+            console.log("No hay usuario seleccionado en LocalStorage.");
+        }
+    });
+</script>
+
+<body>
+        <!-- Barra de Navegación -->
+<nav class="navbar">
+  <div class="navbar-left">
+    <img src="logo_eco.png" alt="logoEco" class="logo" />
+    <span class="navbar-title">Biblioteca de Economía</span>
+  </div>
+  <div class="navbar-right">
+    <a href="menu.html" class="navbar-link"><i class="fas fa-home"></i> Volver</a>
+  </div>
+</nav>
+    
+    <div class="container mt-3">
+        <h2 class="text-center">Registro de Préstamos de Libros</h2>
+        <form class="shadow p-4 rounded bg-white" id="prestamoForm">
+            <div class="form-group">
+
+
+                <label for="matriculaUsuario">Matrícula</label>
+                <input type="text" class="form-control" id="matriculaUsuario" readonly>
+            </div>
+            
+            <div class="form-group">
+                <label for="nombreUsuario">Nombre</label>
+                <input type="text" class="form-control" id="nombreUsuario" readonly>
+            </div>
+            
+            <div class="form-group">
+                <label for="facultadUsuario">Facultad</label>
+                <input type="text" class="form-control" id="facultadUsuario" readonly>
+            </div>
+            
+            <div class="form-group">
+                <label for="telefonoUsuario">Teléfono</label>
+                <input type="text" class="form-control" id="telefonoUsuario" readonly>
+            </div>
+            
+            <div id="librosContainer">
+                <div class="form-group libro">
+                    <label for="codigoLibro">Código del Libro</label>
+                    <input type="text" class="form-control" placeholder="Ingrese el código del libro" required>
+                </div>
+
+                <div class="form-group libro">
+                    <label for="cantidadLibros">Cantidad de Libros Prestados</label>
+                    <input type="number" class="form-control" placeholder="Ingrese cantidad" required min="1">
+                </div>
+
+                <button type="button" class="btn btn-secondary mb-3" id="agregarLibro">+</button>
+            </div>
+
+            <div class="form-group libro">
+                <label for="fechaPrestamo">Fecha de Préstamo</label>
+                <input type="date" class="form-control" required>
+            </div>
+
+            <div class="form-group libro">
+                <label for="fechaDevolucion">Fecha de Devolución</label>
+                <input type="date" class="form-control" required>
+            </div>
+
+            <button type="submit" class="btn btn-success btn-block mt-3">Registrar Préstamo</button>
+
+            <br><button type="submit" class="btn btn-submit btn-block">Generar Préstamo</button>
+        </form>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.1/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script>
+        document.getElementById('agregarLibro').addEventListener('click', function() {
+            const librosContainer = document.getElementById('librosContainer');
+            const nuevoLibro = document.createElement('div');
+            nuevoLibro.classList.add('form-group', 'libro');
+
+            nuevoLibro.innerHTML = `
+                <label for="codigoLibro">Código del Libro</label>
+                <input type="text" class="form-control" placeholder="Ingrese el código del libro" required>
+                <label for="cantidadLibros">Cantidad de Libros Prestados</label>
+                <input type="number" class="form-control" placeholder="Ingrese cantidad" required min="1">
+            `;
+
+            librosContainer.appendChild(nuevoLibro);
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title> Biblioteca de Economía</title>
+  <link rel="stylesheet" href="estilos.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script type="module" src="librosConecBD.js"></script>
+</head>
+<body class="menu-body">
+
+    <!-- Barra de Navegación -->
+<nav class="navbar">
+  <div class="navbar-left">
+    <img src="logo_eco.png" alt="logoEco" class="logo" />
+    <span class="navbar-title">Biblioteca de Economía</span>
+  </div>
+  <div class="barra-busqueda">
+     <input type="text" id="search" placeholder="Buscar por título o autor..." />
+     <button id="searchBtn"><i class="fas fa-search"></i></button>
+</div>
+  <div class="navbar-right">
+    <a href="index.html" class="navbar-link"><i class="fas fa-home"></i> Inicio</a>
+  </div>
+</nav>
+
+<div class="contenido-principal">
+  <div id="results" class="resultados-libros"></div>
+
+      <!-- Modal para mostrar el código del libro -->
+<div id="modalCodigo" class="modal hidden">
+    <div class="modal-contenido">
+      <span id="cerrarModal" class="cerrar">&times;</span>
+      <h2> Código del Libro</h2>
+      <p id="codigoLibroTexto"></p>
+    </div>
+  </div>  
+
+  <aside class="menu-lateral">
+    <h2><i class="fas fa-landmark"></i> El lugar donde el futuro se construye</h2>
+    <div class="menu-container">
+      <img src="biblioteca.png" alt="Imagen de Biblioteca" class="menu-img" />
+      <div class="button-row">
+        <a href="registro.html"><i class="fas fa-user-plus"></i> Registrar Usuario</a>
+        <a href="buscar.html"><i class="fas fa-search"></i> Buscar Usuario</a>
+        <a href="mostrar.html"><i class="fas fa-database"></i> Mostrar Registros</a>
+      </div>
+    </div>
+  </aside>
+</div>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Registrar Préstamo</title>
+  <link rel="stylesheet" href="estilos.css" />
+  <script type="module" src="libros.js"></script>
+  <script type="module" src="registrarPrestamo.js"></script>
+</head>
+<body>
+        <!-- Barra de Navegación -->
+<nav class="navbar">
+  <div class="navbar-left">
+    <img src="logo_eco.png" alt="logoEco" class="logo" />
+    <span class="navbar-title">Biblioteca de Economía</span>
+  </div>
+  <div class="navbar-right">
+    <a href="menu.html" class="navbar-link"><i class="fas fa-home"></i> Volver</a>
+  </div>
+</nav>
+
+  <form class="prestamo-form" id="formPrestamo">
+    <h2>Registrar Préstamo</h2>
+
+    <label for="matricula">Matrícula</label>
+    <input type="text" id="matricula" name="matricula" readonly>
+
+    <label for="nombre">Nombre</label>
+    <input type="text" id="nombre" name="nombre" readonly>
+
+    <label for="facultad">Facultad</label>
+    <input type="text" id="facultad" name="facultad" readonly>
+
+    <label for="telefono">Teléfono</label>
+    <input type="text" id="telefono" name="telefono" readonly>
+
+    <!-- INICIO DEL FORMULARIO DINÁMICO DE LIBROS -->
+    <div id="librosContainer">
+      <div class="form-group libro">
+        <label for="codigoLibro">Código del Libro</label>
+        <div class="input-group">
+          <input type="text" class="form-control codigoLibro" placeholder="Ingrese el código del libro" required>
+          <div class="input-group-append">
+            <button type="button" class="btn btn-info buscarLibro">Buscar</button>
+          </div>
+        </div>
+        <small class="infoLibro text-muted"></small>
+      </div>
+    </div>    
+    
+    <br> <button type="button" class="btn btn-secondary mb-3" id="agregarLibro">+</button>
+    <!-- FIN DEL FORMULARIO DINÁMICO DE LIBROS -->
+
+    <button type="submit" class="btn btn-primary btn-block" style="font-size: 1rem;">Registrar Préstamo</button>
+
+    <div id="mensajePrestamo"></div>
+
+<!-- Sección de información de préstamos -->
+<div id="seccionPrestamos" style="display: none; margin-top: 20px;">
+  <h4>📄 Préstamos Activos</h4>
+  <p><strong>Cantidad de libros prestados:</strong> <span id="cantidadPrestamos"></span></p>
+  <p><strong>Fecha del préstamo:</strong> <span id="fechaPrestamo"></span></p>
+  <p><strong>Fecha de entrega:</strong> <span id="fechaEntrega"></span></p>
+</div>
+  </form>
+
+</body>
+</html>

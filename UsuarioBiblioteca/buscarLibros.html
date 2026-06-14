@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Búsqueda de Libros</title>
+    <link rel="stylesheet" href="estiloLibros.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <script type="module" src="librosConecBD.js"></script>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Búsqueda de Libros</h1>
+        <img src="Libro1.jpg" alt="Libros" class="header-image">
+        <div class="search-bar">
+            <input type="text" id="search" placeholder="Buscar por título o autor..." />
+            <button id="searchBtn"><i class="fas fa-search"></i> Buscar</button>
+        </div>
+        <div id="results"></div>
+    </div>
+    
+    <!-- Modal para mostrar el código del libro -->
+<div id="modalCodigo" class="modal hidden">
+    <div class="modal-contenido">
+      <span id="cerrarModal" class="cerrar">&times;</span>
+      <h2>📄 Código del Libro</h2>
+      <p id="codigoLibroTexto"></p>
+    </div>
+  </div>  
+   
+</body>
+</html>

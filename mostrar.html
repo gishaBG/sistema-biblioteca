@@ -1,0 +1,46 @@
+<!-- mostrar.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mostrar Registros</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+
+      <!-- Barra de Navegación -->
+<nav class="navbar">
+  <div class="navbar-left">
+    <img src="logo_eco.png" alt="logoEco" class="logo" />
+    <span class="navbar-title">Biblioteca de Economía</span>
+  </div>
+  <div class="navbar-right">
+    <a href="menu.html" class="navbar-link"><i class="fas fa-home"></i> Volver</a>
+  </div>
+</nav>
+
+  <br><br><h2 class="titulo-usuarios">
+  <img src="usuarios.png" alt="Icono de usuario" style="width: 35px; vertical-align: middle; margin-right: 8px;">
+  Registros de Usuarios
+</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Matrícula</th>
+        <th>Nombre</th>
+        <th>Facultad</th>
+        <th>Teléfono</th>
+        <th>Fecha de Registro</th>
+        <th>Préstamos</th>
+      </tr>
+    </thead>
+    <tbody id="registrosContainer">
+      <!-- Los registros se llenan dinámicamente -->
+    </tbody>
+  </table>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>

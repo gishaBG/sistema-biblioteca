@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Buscar Usuario</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+
+      <!-- Barra de Navegación -->
+<nav class="navbar">
+  <div class="navbar-left">
+    <img src="logo_eco.png" alt="logoEco" class="logo" />
+    <span class="navbar-title">Biblioteca de Economía</span>
+  </div>
+  <div class="navbar-right">
+    <a href="menu.html" class="navbar-link"><i class="fas fa-home"></i> Volver</a>
+  </div>
+</nav>
+
+  <div id="busquedaUsuario" class="form-box">
+    <h2>
+      <img src="buscarUsuario.png" alt="Icono de usuario" style="width: 40px; vertical-align: middle; margin-right: 8px;">
+      Buscar Usuario
+    </h2>    
+    <input type="text" id="buscarMatricula" placeholder="Ingresa la matrícula" />
+    <button id="btnBuscar">Buscar</button>
+    <div id="resultadoBusqueda" style="margin-top: 1rem;"></div>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
